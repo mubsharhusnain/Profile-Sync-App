@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Mubshar_1075_MAD_Ass2" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.Mubshar_1075_MAD_Ass2" parent="Base.Theme.Mubshar_1075_MAD_Ass2" />\
+    <style name="btn_style">
+        <item name="android:backgroundTint">@color/btn_light</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textColor">#FFF</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="txt_style">
+        <item name="android:textSize">25sp</item>
+        <item name="android:textColor">@color/btn_light</item>
+    </style>
+</resources>
